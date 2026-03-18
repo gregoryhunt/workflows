@@ -28,7 +28,6 @@ This extension transforms the Gemini CLI into a senior AI architect and develope
 | `/plan` | Create a structured plan from research or a ticket. | `/plan [path/to/research.md]` |
 | `/implement` | Execute an approved plan phase-by-phase. | `/implement [path/to/plan.md]` |
 | `/share` | Promote a personal feature directory to the shared namespace. | `/share [personal/path]` |
-| `/setup` | Configure a project for the workflow (tools/MCPs). | `/setup [stack-name]` |
 | `/upgrade` | Migrate existing documentation to the latest version. | `/upgrade` |
 
 ## Installation
