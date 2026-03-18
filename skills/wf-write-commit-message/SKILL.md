@@ -1,5 +1,5 @@
 ---
-name: write-commit-message
+name: wf-write-commit-message
 description: Use when creating git commits to ensure consistent, clear commit messages following conventional commits format.
 ---
 

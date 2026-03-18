@@ -1,5 +1,5 @@
 ---
-name: coderabbit-review
+name: wf-coderabbit-review
 description: Execute an iterative CodeRabbit review cycle to ensure high-quality code reviews after implementation.
 ---
 

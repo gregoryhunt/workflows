@@ -1,4 +1,4 @@
-name = "research"
+name = "wf-research"
 description = "Conducts comprehensive codebase research using specialized agents."
 prompt = """
 # Research Codebase
@@ -21,6 +21,6 @@ You are conducting comprehensive codebase research by composing specialized skil
 - Answer user's questions with evidence.
 
 ### Step 5: Write Document
-- Use `determine-feature-slug` and `write-research-doc` skills.
-- File path: `thoughts/{namespace}/NNNN-description/research.md`.
+- Use `wf-determine-feature-slug` and `wf-write-research-doc` skills.
+- File path: `thoughts/{namespace}/NNNN-description/wf-wf-research.md`.
 """

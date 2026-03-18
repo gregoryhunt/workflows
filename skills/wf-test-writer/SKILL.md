@@ -1,5 +1,5 @@
 ---
-name: test-writer
+name: wf-test-writer
 description: Generate tests following project patterns without loading test code into main agent context
 ---
 

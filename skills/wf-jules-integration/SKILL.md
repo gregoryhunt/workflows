@@ -1,5 +1,5 @@
 ---
-name: jules-integration
+name: wf-jules-integration
 description: Strategic orchestration for Jules-driven iterative improvements and large-scale refactoring.
 ---
 

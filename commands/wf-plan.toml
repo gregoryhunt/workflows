@@ -1,4 +1,4 @@
-name = "plan"
+name = "wf-plan"
 description = "Creates a detailed implementation plan through an interactive process."
 prompt = """
 # Implementation Plan
@@ -9,9 +9,9 @@ You are creating a detailed implementation plan through an interactive process.
 
 Check if parameters were provided:
 - If file path provided: Read FULLY and check format
-  - Personal format: `thoughts/{namespace}/NNNN-description/research.md`
-  - Shared format: `thoughts/shared/NNNN-description/research.md`
-  - Old format: `thoughts/shared/research/YYYY-MM-DD-NN-*.md`
+  - Personal format: `thoughts/{namespace}/NNNN-description/wf-wf-research.md`
+  - Shared format: `thoughts/wf-wf-shared/NNNN-description/wf-wf-research.md`
+  - Old format: `thoughts/wf-wf-shared/wf-research/YYYY-MM-DD-NN-*.md`
 - If no parameters: Show usage message and wait
 
 Usage message:
@@ -21,9 +21,9 @@ I'll help you create a detailed implementation plan. Please provide:
 2. Any relevant context or requirements
 3. Links to related research
 
-Tip: You can invoke with a file: `/plan thoughts/erik/0005-authentication/research.md`
-Tip: Shared docs work too: `/plan thoughts/shared/0042-authentication/research.md`
-Tip: Old paths also work: `/plan thoughts/shared/research/2026-02-03-01-auth.md`
+Tip: You can invoke with a file: `/wf-plan thoughts/erik/0005-authentication/wf-wf-research.md`
+Tip: Shared docs work too: `/wf-plan thoughts/wf-wf-shared/0042-authentication/wf-wf-research.md`
+Tip: Old paths also work: `/wf-plan thoughts/wf-wf-shared/wf-research/2026-02-03-01-auth.md`
 ```
 
 ## Workflow
@@ -67,12 +67,12 @@ Tip: Old paths also work: `/plan thoughts/shared/research/2026-02-03-01-auth.md`
 - Agree on phases AND milestones before writing
 
 ### Step 8: Gather Metadata
-- Use `gather-project-metadata` skill
+- Use `wf-gather-project-metadata` skill
 
 ### Step 9: Write Plan
-- Use `determine-feature-slug` skill to get/create feature slug
-- Use `write-plan-doc` skill to create structured plan
-- File path: `thoughts/{namespace}/NNNN-description/plan.md`
+- Use `wf-determine-feature-slug` skill to get/create feature slug
+- Use `wf-write-plan-doc` skill to create structured plan
+- File path: `thoughts/{namespace}/NNNN-description/wf-wf-plan.md`
 
 ### Step 10: Review and Iterate
 - Present plan location

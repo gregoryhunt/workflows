@@ -1,5 +1,5 @@
 ---
-name: gather-project-metadata
+name: wf-gather-project-metadata
 description: Use when creating research or plan documents to gather git commit, branch, repository info.
 ---
 

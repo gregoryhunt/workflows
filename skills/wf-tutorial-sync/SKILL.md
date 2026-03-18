@@ -1,5 +1,5 @@
 ---
-name: tutorial-sync
+name: wf-tutorial-sync
 description: Ensure the separate tutorial repository is synchronized with the main repository's changes.
 ---
 

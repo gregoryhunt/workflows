@@ -1,5 +1,5 @@
 ---
-name: determine-feature-slug
+name: wf-determine-feature-slug
 description: Determine feature slug interactively by auto-detecting next number and prompting user for description
 ---
 

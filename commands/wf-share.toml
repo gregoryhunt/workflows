@@ -1,9 +1,9 @@
-name = "share"
-description = "Share personal documents to the team's shared namespace."
+name = "wf-share"
+description = "Share personal documents to the team's wf-shared namespace."
 prompt = """
 # Share Documents
 
-You are sharing personal documents to the team's shared namespace.
+You are sharing personal documents to the team's wf-shared namespace.
 
 ## Initial Response
 
@@ -18,10 +18,10 @@ I'm ready to share your documents to the team namespace. Please provide the path
 - Check that the provided path exists in `thoughts/{username}/NNNN-description/`.
 
 ### Step 2: Execute Share
-- Use the `share-docs` skill to handle the sharing workflow.
-- Copy documents to `thoughts/shared/` with next available number.
+- Use the `wf-share-docs` skill to handle the sharing workflow.
+- Copy documents to `thoughts/wf-wf-shared/` with next available number.
 - Commit and push immediately.
 
 ### Step 3: Report Result
-- Show the shared location.
+- Show the wf-shared location.
 """

@@ -1,5 +1,5 @@
 ---
-name: write-research-doc
+name: wf-write-research-doc
 description: Use when documenting research findings to create properly structured research documents with frontmatter, sections, and file references.
 ---
 

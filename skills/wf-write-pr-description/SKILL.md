@@ -1,5 +1,5 @@
 ---
-name: write-pr-description
+name: wf-write-pr-description
 description: Use when creating pull requests to write clear, structured PR descriptions that help reviewers understand changes.
 ---
 

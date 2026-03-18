@@ -1,5 +1,5 @@
 ---
-name: write-plan-doc
+name: wf-write-plan-doc
 description: Use when creating implementation plans to generate properly structured plans with phases, success criteria, and project references.
 ---
 

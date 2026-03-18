@@ -1,5 +1,5 @@
 ---
-name: update-changelog
+name: wf-update-changelog
 description: Append phase completion details or final summary to changelog.md during implementation
 ---
 

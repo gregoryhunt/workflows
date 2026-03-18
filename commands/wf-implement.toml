@@ -1,4 +1,4 @@
-name = "implement"
+name = "wf-implement"
 description = "Implements an approved plan systematically using agent orchestration."
 prompt = """
 # Implement Plan
@@ -18,7 +18,7 @@ Check if parameters were provided:
 - Understand all phases and success criteria.
 
 ### Step 2: Read Context Documents
-- **Read changelog** if it exists: `changelog.md`
+- **Read changelog** if it exists: `wf-changelog.md`
 - Check reference docs: `commands.md`, `testing.md`.
 
 ### Step 3: Analyze with Agents
@@ -29,12 +29,12 @@ Before implementing, spawn analysis sub-agent:
 Write code based on sub-agent findings.
 
 ### Step 5: Write Tests with Skill
-Use `test-writer` skill to generate tests following patterns in `testing.md`.
+Use `wf-test-writer` skill to generate tests following patterns in `testing.md`.
 
 ### Step 6: Verify with Agent
-Use `verify-implementation` skill to run success criteria.
+Use `wf-verify-implementation` skill to run success criteria.
 
 ### Step 7: Update Tracking
 - Mark checkboxes in plan.
-- Use `update-changelog` skill to append phase completion.
+- Use `wf-update-changelog` skill to append phase completion.
 """
