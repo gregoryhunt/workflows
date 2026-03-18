@@ -1,0 +1,11 @@
+{
+  "name": "workflows",
+  "description": "Custom research, planning, and implementation workflows with agent-awareness and platform debugging orchestration",
+  "author": {
+    "name": "Gregory Hunt"
+  },
+  "version": "1.4.0",
+  "experimental": {
+    "enableAgents": true
+  }
+}

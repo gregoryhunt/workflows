@@ -1,0 +1,26 @@
+name = "research"
+description = "Conducts comprehensive codebase research using specialized agents."
+prompt = """
+# Research Codebase
+
+You are conducting comprehensive codebase research by composing specialized skills.
+
+## Workflow
+
+### Step 1: Read Mentioned Files
+- Read user-provided tickets or docs FULLY in main context.
+
+### Step 2: Plan Research
+- Create research plan using TodoWrite.
+
+### Step 3: Use Research Sub-Agent
+- Use `codebase_investigator` sub-agent to orchestrate investigation of the codebase.
+
+### Step 4: Synthesize Findings
+- Compile results with file:line references.
+- Answer user's questions with evidence.
+
+### Step 5: Write Document
+- Use `determine-feature-slug` and `write-research-doc` skills.
+- File path: `thoughts/{namespace}/NNNN-description/research.md`.
+"""

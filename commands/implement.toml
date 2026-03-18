@@ -1,0 +1,40 @@
+name = "implement"
+description = "Implements an approved plan systematically using agent orchestration."
+prompt = """
+# Implement Plan
+
+You are implementing an approved plan systematically.
+
+## Initial Response
+
+Check if parameters were provided:
+- If plan file provided: Detect format and read FULLY
+- If no parameters: Show usage message and wait
+
+## Workflow
+
+### Step 1: Read Plan
+- Read plan file FULLY.
+- Understand all phases and success criteria.
+
+### Step 2: Read Context Documents
+- **Read changelog** if it exists: `changelog.md`
+- Check reference docs: `commands.md`, `testing.md`.
+
+### Step 3: Analyze with Agents
+Before implementing, spawn analysis sub-agent:
+- Use `codebase_investigator` for architectural analysis and similar pattern identification.
+
+### Step 4: Implement Changes (Main Agent)
+Write code based on sub-agent findings.
+
+### Step 5: Write Tests with Skill
+Use `test-writer` skill to generate tests following patterns in `testing.md`.
+
+### Step 6: Verify with Agent
+Use `verify-implementation` skill to run success criteria.
+
+### Step 7: Update Tracking
+- Mark checkboxes in plan.
+- Use `update-changelog` skill to append phase completion.
+"""
